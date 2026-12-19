@@ -1,0 +1,370 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KI-KOMPASS 6.1 | Lernakademie</title><link rel="icon" href="./marke.svg" type="image/svg+xml"><meta name="theme-color" content="#e20074"><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f8;color:#20202a;font:16px system-ui}header{background:white;border-bottom:1px solid #ddd;padding:20px 5%;display:flex;justify-content:space-between;align-items:center}strong.brand{color:#e20074;font-size:24px}main{max-width:1100px;margin:auto;padding:28px 20px}button,input,select{font:inherit;border:1px solid #ddd;border-radius:10px;padding:12px}button{cursor:pointer;background:white}button:hover{border-color:#e20074}button.primary{background:#e20074;color:white;border:0}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.hero{background:#20202a;color:white;padding:30px;border-radius:20px}.hero h1{font-size:clamp(28px,5vw,45px);margin:10px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px;margin:20px 0}.card{background:white;border:1px solid #e5e5ea;border-radius:16px;padding:22px}.muted{color:#666;font-size:14px}.pink{color:#e20074}.bar{height:9px;background:#ddd;border-radius:10px;overflow:hidden}.bar i{display:block;background:#e20074;height:100%}h2,h3{margin-top:0}button.lesson{text-align:left;width:100%;margin:5px 0;display:flex;justify-content:space-between;gap:10px}.prompt{background:#f5f5f8;padding:18px;border-radius:12px;white-space:pre-wrap}label{display:block;margin:12px 0}input,select{max-width:100%}footer{padding:20px;text-align:center;color:#666;font-size:13px}a{color:#b00059}.tag{font-size:12px;letter-spacing:1px;font-weight:bold}.choice{display:block;width:100%;text-align:left;margin:8px 0}#notice{background:#fff5fa;padding:12px;border-radius:10px;margin:15px 0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:radial-gradient(ellipse at 90% 0%,#fce0ef 0,transparent 42%),radial-gradient(ellipse at 0% 40%,#e8eaf7 0,transparent 48%),#f7f7fa;min-height:100vh}header{position:sticky;top:0;z-index:5;background:#ffffffc9;backdrop-filter:blur(24px);border:0;box-shadow:0 1px 0 #0000000a}header small{display:block;color:#777;font-size:11px;letter-spacing:1.6px;margin-top:5px}header span{text-align:right;font-size:13px;font-weight:600}.brand{letter-spacing:-1px}.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 95% 10%,#a90065,transparent 55%),linear-gradient(125deg,#181322,#34203b 65%,#621447);padding:clamp(24px,5vw,48px);border-radius:30px;box-shadow:0 20px 50px #42133225}.hero:after{content:'✧';position:absolute;right:4%;top:-25%;font-size:260px;color:#ffffff10;pointer-events:none}.hero h1{max-width:740px;letter-spacing:-2px;line-height:1.06}.hero p{color:#f5ddeb}.card{border:1px solid #ffffff;border-radius:24px;background:#ffffffd9;box-shadow:0 8px 30px #29204408;backdrop-filter:blur(12px)}h1,h2{letter-spacing:-.7px}button{border-radius:14px;font-weight:600;transition:transform .15s,background .15s;min-height:44px}button:hover{transform:translateY(-1px);background:#fff0f8}button.primary{background:linear-gradient(120deg,#e20074,#b60078);box-shadow:0 5px 15px #e2007425}button.primary:hover{background:#bd0062}nav{gap:7px}nav button{border:0;background:#ffffffa8}button.lesson{border:0;background:#f7f7fa;padding:16px}button.choice{padding:18px;border:1px solid #e8e4ed}button:focus-visible{outline:3px solid #e20074;outline-offset:3px}.medal{display:grid;place-items:center;width:78px;height:78px;border-radius:50%;font-size:35px;background:linear-gradient(135deg,#fff1ce,#c98d39);box-shadow:inset 0 0 0 5px #ffffff55,0 8px 20px #0001;margin-bottom:16px}.silver{background:linear-gradient(135deg,#fff,#9aa9bd)}.gold{background:linear-gradient(135deg,#fff5bc,#d8a52a)}.locked{filter:grayscale(1);opacity:.5}.celebrate{text-align:center;padding:24px;background:linear-gradient(135deg,#fff0f8,#f4f1ff);border-radius:20px}.certificate{display:none}@media print{body{background:white}body.printing>*:not(#certificate){display:none!important}body.printing #certificate{display:block!important} @page{size:A4 landscape;margin:12mm}.certificate{border:3px solid #e20074;padding:22mm;text-align:center;color:#222;min-height:175mm}.certificate h1{font-size:40pt}.certificate h2{font-size:28pt}.certificate p{font-size:15pt}}@media(max-width:550px){header{padding:14px}strong.brand{font-size:20px}main{padding:16px 12px}.hero h1{letter-spacing:-1px}.grid{grid-template-columns:1fr}.hero:after{font-size:170px}nav button{font-size:13px;padding:10px}}
+textarea{font:inherit;border:1px solid #ddd;border-radius:12px;padding:12px}body{background:radial-gradient(ellipse at 90% 0%,#fce0ef,transparent 45%),#f5f5f8}.hero{background:linear-gradient(125deg,#211326,#502044 65%,#a90060)}.card{box-shadow:0 8px 30px #27152a09} body{background:radial-gradient(ellipse at top right,#fce0ef,transparent 45%),#f5f5f8}.hero{background:linear-gradient(125deg,#201528,#4d1940 65%,#8c155a);box-shadow:0 12px 30px #4d194025}.card{box-shadow:0 4px 20px #20202a08}details{padding:10px 0;border-bottom:1px solid #eee}summary{cursor:pointer} body[data-theme=dark]{background:#18151e;color:#f5eef6;color-scheme:dark}body[data-theme=dark] :is(header,.card,button:not(.primary),.prompt,.celebrate,input,select,textarea,#notice){background:#292431;color:#f5eef6;border-color:#514758}body[data-theme=dark] :is(.muted,footer,header small){color:#c7bacb}body[data-theme=dark] a{color:#ff83c4}body[data-theme=dark] .pink{color:#ff83c4}.compact .card{padding:12px}.compact button.lesson{padding:8px}.quiet *{animation:none!important;transition:none!important}strong.brand{display:inline-flex;align-items:center;gap:12px;line-height:1.15;color:#ad0059}strong.brand img{flex:none}body[data-theme=dark] strong.brand{color:#ff83c4}.hero{background:linear-gradient(115deg,#231923,#381532 70%,#840049);box-shadow:0 12px 30px #4d194025}@media(max-width:550px){strong.brand{gap:8px}strong.brand img{width:34px;height:34px}} </style><header><strong class="brand"><img src="./marke.svg" alt="" width="44" height="44">KI-KOMPASS</strong><span>VKG 21 · Sachsen<small>REGION SÜDOST</small></span></header><main><nav id="nav"></nav><div id="app"></div></main><footer><span id="sync" role="status">Online verbunden</span> ·  · KI-Kompass · Online-Edition 6.1 · Kein offizielles Telekom-System · Nur fiktive Übungsdaten</footer><script>const practiceCases = {
+  3: {
+    correct: 0,
+    question: 'Du willst eine Reklamation als fiktiven Fall im Shop-Briefing üben. Was gibst du in das KI-Werkzeug ein?',
+    choices: ['Einen erfundenen Fall ohne Namen, Rufnummer oder Vertragsnummer', 'Die Originalnachricht ohne Namen, aber mit Ruf- und Vertragsnummer'],
+    feedback: 'Auch Ruf- und Vertragsnummern können eine Person identifizierbar machen. Schreibe einen vollständig erfundenen Fall.',
+    example: 'Spiele einen fiktiven Kunden, dessen Router nach einem Neustart keine Verbindung mehr hat. Bewerte meine Antwort auf Verständlichkeit und Empathie.'
+  },
+  19: {
+    correct: 1,
+    question: 'Welcher Prompt liefert einen brauchbaren Entwurf für ein Glasfaser-Briefing?',
+    choices: ['Schreib alles Wichtige zu Glasfaser.', 'Erstelle für ein fünfminütiges Shop-Briefing drei Stichpunkte zu Technik, Kundennutzen und einer Rückfrage. Verwende keine Preise.'],
+    feedback: 'Zielgruppe, Zeitrahmen und gewünschtes Format geben dem Entwurf eine klare Richtung.',
+    example: 'Du hilfst einem Shop-Team. Erkläre Glasfaser in drei kurzen Stichpunkten ohne Fachsprache und ergänze eine Verständnisfrage.'
+  },
+  16: {
+    correct: 0,
+    question: 'Eine KI nennt auf Nachfrage einen konkreten Tarifpreis. Was machst du vor der Beratung?',
+    choices: ['Den Preis in einer gültigen freigegebenen Quelle abgleichen', 'Der KI dieselbe Frage nochmal stellen und bei gleicher Antwort den Preis übernehmen'],
+    feedback: 'Zwei gleichlautende Antworten ersetzen keinen Abgleich mit der gültigen Quelle.',
+    example: 'Prüfe zuerst den Preis und die Bedingungen im freigegebenen Angebotstool. Formuliere danach mit den geprüften Angaben eine verständliche Erklärung.'
+  }
+};
+
+const additionalExamQuestions = [
+  ['Was prüfst du bei einem KI-generierten Tarifvergleich zuerst?', 'Ob der Vergleich aktuelle, gültige Konditionen verwendet', 'Ob der Text besonders selbstbewusst klingt'],
+  ['Wie übst du ein Wochengespräch mit KI?', 'Mit einer erfundenen Person und fiktiven Zahlen', 'Mit dem aktuellen personenbezogenen Leistungsbericht'],
+  ['Wie machst du eine KI-Erklärung für Einsteiger verständlicher?', 'Zielgruppe und Wortlimit angeben und Fachbegriffe erklären lassen', 'Nur um eine längere Erklärung bitten'],
+  ['Eine Quelle widerspricht dem KI-Entwurf. Wie gehst du damit um?', 'Die gültige Quelle prüfen und den Entwurf korrigieren', 'Den Entwurf übernehmen, wenn er plausibel klingt']
+];
+
+const examPractice = ['Morgen steht ein fünfminütiges Glasfaser-Briefing an. Welcher Prompt ist einsatzbereit?',
+  'Schreibe drei kurze Stichpunkte für neue Shop-Mitarbeitende. Erkläre den Nutzen einfach, erfinde keine Preise und ergänze eine Verständnisfrage.',
+  'Schreib irgendwas zu Glasfaser und nenne einen Preis, auch wenn du ihn nur schätzt.',
+  'Fasse diese echte Kundenakte zusammen und nutze sie als Beispiel im Team.'];
+const guestKey='ki-kompass-guest-v1';
+const guestDefaults={name:'Gast',shop:'',done:[],recognized:[],passed:false};
+let guestProfile={...guestDefaults};
+try {
+  const saved=JSON.parse(localStorage.getItem(guestKey));
+  if(saved&&Array.isArray(saved.done)&&Array.isArray(saved.recognized))guestProfile={...guestDefaults,...saved};
+} catch {}
+window.initialDB={me:guestProfile};
+window.shops=[''];
+window.weeklyTraining=null;
+window.isAdmin=false;
+window.isOwner=false;
+window.trainingShop='';
+window.practiceCases=practiceCases;
+const guestAttempts={};
+function persistGuest(snapshot=guestProfile){
+  try {localStorage.setItem(guestKey,JSON.stringify(snapshot));return true;} catch {return false;}
+}
+function shuffledGuest(items){
+  for(let i=items.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [items[i],items[j]]=[items[j],items[i]];
+  }
+  return items;
+}
+function guestAttempt(type,items){
+  const token=globalThis.crypto?.randomUUID?.()||String(Math.random());
+  guestAttempts[type]={token,items};
+  return {token,items:items.map(({answer,...item})=>item)};
+}
+async function guestApi(path,data){
+  if(path==='profile'){
+    Object.assign(guestProfile,data);
+    if(!persistGuest())throw Error('Dieser Browser konnte die Einstellungen nicht speichern.');
+    return {};
+  }
+  if(path==='lesson'){
+    const correct=data.choice===data.lesson%2;
+    if(correct&&!guestProfile.done.includes(data.lesson)){
+      if(!persistGuest({...guestProfile,done:[...guestProfile.done,data.lesson]}))
+        throw Error('Dieser Browser konnte den Fortschritt nicht speichern.');
+    }
+    return {correct};
+  }
+  if(path==='skill/start'){
+    const level=data.level;
+    const pool=shuffledGuest(lessons.slice(level*20,level*20+20).filter(l=>!mandatory.includes(l.i))).slice(0,9);
+    return guestAttempt('skill',[lessons[4],...pool].map(l=>{
+      const opts=shuffledGuest([l.right,l.wrong]);
+      return {i:l.i,opts,answer:opts.indexOf(l.right)};
+    }));
+  }
+  if(path==='exam/start'){
+    const bank=[...shuffledGuest([...questions,...additionalExamQuestions]).slice(0,8),examPractice];
+    const {token,items}=guestAttempt('exam',bank.map(([question,...options])=>{
+      const choices=shuffledGuest([...options]);
+      return {question,choices,answer:choices.indexOf(options[0])};
+    }));
+    return {token,questions:items};
+  }
+  const type=path==='skill/finish'?'skill':path==='exam'?'exam':null;
+  const attempt=type&&guestAttempts[type];
+  if(!attempt||attempt.token!==data.token)throw Error('Bitte starte einen neuen Versuch.');
+  delete guestAttempts[type];
+  if(type==='skill'){
+    const missed=attempt.items.filter((item,i)=>item.answer!==data.answers[i]).map(item=>item.i);
+    const passed=missed.length<=(testLevel===2?1:2)&&!missed.includes(4);
+    if(passed){guestProfile.recognized=[...new Set([...guestProfile.recognized,testLevel])];persistGuest();}
+    return {passed,missed};
+  }
+  const score=attempt.items.slice(0,8).filter((item,i)=>item.answer===data.answers[i]).length;
+  const practicePassed=attempt.items[8].answer===data.answers[8];
+  const passed=score>=7&&practicePassed&&credits().length===60;
+  if(passed){guestProfile.passed=true;persistGuest();}
+  return {score,practicePassed,passed};
+}
+
+
+const raw=`Was ist KI?|KI verarbeitet Muster und erzeugt Antworten, ohne menschliches Verständnis zu garantieren.|Erkläre KI einem zehnjährigen Kind.|KI kann Fehler machen.|KI weiß immer alles.
+KI im Alltag|Empfehlungen und Spracherkennung nutzen häufig KI.|Nenne drei Beispiele für KI im Alltag.|Auch Empfehlungen können KI nutzen.|KI gibt es nur in Robotern.
+Möglichkeiten und Grenzen|KI kann Texte erstellen, aber keine Wahrheit garantieren.|Nenne drei Stärken und Grenzen von KI.|Antworten müssen geprüft werden.|KI ersetzt jede Prüfung.
+KI-Werkzeuge|Werkzeuge unterscheiden sich nach Zweck und Freigabe.|Vergleiche ChatGPT, Copilot und Gemini anhand typischer Aufgaben.|Werkzeug und Freigabe müssen zur Aufgabe passen.|Alle Werkzeuge sind identisch.
+Datenschutz|Keine Kunden-, Mitarbeiter- oder internen Daten in nicht freigegebene Systeme eingeben.|Welche Angaben sollte ich aus einem fiktiven Kundenbeispiel entfernen?|Personenbezogene Daten schützen.|Kundennummern sind immer unbedenklich.
+ChatGPT kennenlernen|Ein privates Konto ist freiwillig; nutze alternativ ein zugelassenes Werkzeug.|Öffne freiwillig chatgpt.com oder ein freigegebenes Werkzeug und erkunde die Oberfläche.|Ein privates Konto darf freiwillig bleiben.|Jeder muss ein Privatkonto anlegen.
+Erste Frage|Eine klare Frage hilft dem Modell.|Warum ist der Himmel blau? Antworte in zwei Sätzen.|Eine konkrete Frage hilft.|Fragen müssen programmiert werden.
+Was ist ein Prompt?|Ein Prompt ist eine Anweisung oder Frage an KI.|Erkläre den Begriff Prompt mit einem Beispiel.|Ein Prompt ist eine Eingabe.|Ein Prompt ist ein Passwort.
+Sprachfunktion|Manche KI-Werkzeuge akzeptieren Spracheingaben.|Frage per Sprache nach drei Lerntipps, sofern verfügbar.|Auch Spracheingaben können sensible Daten enthalten.|Spracheingaben sind immer privat.
+Begriffe erklären|Zielgruppe und Länge verbessern Erklärungen.|Erkläre WLAN für Einsteiger in drei Sätzen.|Die Zielgruppe hilft.|Fachbegriffe sind immer besser.
+Text formulieren|KI kann Entwürfe liefern.|Schreibe eine freundliche fiktive Einladung zum Teamfrühstück.|Entwürfe vor Nutzung prüfen.|Entwürfe ungeprüft versenden.
+Übersetzen|KI kann übersetzen, aber Nuancen verfehlen.|Übersetze Guten Morgen, wie kann ich helfen? ins Englische.|Übersetzungen können Fehler enthalten.|Übersetzungen sind garantiert korrekt.
+Ask T entdecken|Nutze den internen freigegebenen Zugang und beachte dessen Regeln.|Öffne Ask T und erkunde die verfügbaren Funktionen.|Interne Nutzungsregeln beachten.|Jede Funktion ist automatisch erlaubt.
+Erste Frage an Ask T|Interne Antworten müssen ebenfalls geprüft werden.|Frage Ask T nach einer allgemeinen Erklärung von Glasfaser.|Antworten mit gültigen Quellen abgleichen.|Interne KI ist unfehlbar.
+Frag Magenta|Frag Magenta ist der digitale Assistent der Telekom für Support, Produktinfos und Services.|Öffne Frag Magenta unter telekom.de/hilfe/frag-magenta. Wähle eine Frage: Wie richte ich meinen Speedport ein? / Was kann ich tun, wenn mein Internet immer wieder ausfällt? / Wie aktiviere ich eine eSIM? Notiere den ersten hilfreichen Schritt. Wenn der Chat Daten oder eine Anmeldung verlangt, beende die Übung.|Allgemeine Fragen stellen und keine echten Kundendaten eingeben.|Für die Übung muss ich eine echte Kundennummer eingeben.
+Suche oder KI?|Suchmaschinen finden Quellen; KI kann Antworten formulieren.|Vergleiche eine Suche nach WLAN mit einer KI-Erklärung.|Quellen können unabhängig geprüft werden.|KI ersetzt alle Quellen.
+Bilder erstellen|Bild-KI erzeugt visuelle Entwürfe.|Erstelle, falls verfügbar, ein Bild eines futuristischen Lernraums ohne Logos.|Bildrechte und Freigaben beachten.|Jedes KI-Bild ist frei verwendbar.
+KI-Fehler|Plausible Antworten können falsch sein.|Bitte KI um drei Beispiele für erfundene Fakten und prüfe eines.|Plausibilität ist kein Beweis.|Selbstbewusste Antworten sind wahr.
+Antworten vergleichen|Verschiedene Prompts können unterschiedliche Ergebnisse liefern.|Frage zweimal nach einer WLAN-Erklärung, einmal für Kinder und einmal für Experten.|Kontext verändert Antworten.|Antworten sind immer gleich.
+Grundlagencheck|Wiederhole Datenschutz, Prompts und Fehlerprüfung.|Erstelle drei Merksätze zur sicheren KI-Nutzung.|Freigabe und Faktenprüfung sind wichtig.|KI darf alles entscheiden.
+Professioneller Prompt|Aufgabe, Kontext, Ziel und Format machen Prompts präziser.|Erkläre WLAN für Einsteiger in drei Stichpunkten ohne Fachsprache.|Format und Zielgruppe helfen.|Nur die Wortzahl zählt.
+Rollen zuweisen|Eine Rolle kann Stil und Perspektive beeinflussen.|Du bist Lerncoach. Erkläre mir eSIM einfach.|Rollen sind Anweisungen, keine Qualifikationsnachweise.|KI wird dadurch zertifizierter Experte.
+Nachfragen|Iterationen verbessern Entwürfe.|Erkläre Glasfaser. Bitte danach um eine kürzere Version.|Nachfragen können verbessern.|Die erste Antwort ist immer optimal.
+Kundenbegrüßung|KI kann Gesprächseinstiege vorschlagen.|Entwirf drei freundliche Begrüßungen für einen fiktiven Shop.|Natürlichkeit selbst beurteilen.|Sätze müssen exakt abgelesen werden.
+Beratung simulieren|Rollenspiele ermöglichen risikofreies Üben.|Spiele einen fiktiven Kunden, der ein einfaches Smartphone sucht. Stelle eine Frage.|Fiktive Rollen genügen.|Echte Kundenprofile sind nötig.
+Einwandbehandlung|Gute Antworten gehen auf Bedürfnisse ein.|Simuliere den Einwand Glasfaser brauche ich nicht und schlage eine offene Frage vor.|Bedarf erfragen statt Druck ausüben.|Einwände ignorieren.
+Glasfaser oder WLAN-Problem?|Ein schneller Anschluss garantiert nicht überall guten WLAN-Empfang.|Ein fiktiver Kunde hat im Schlafzimmer langsames WLAN. Prompt: Stelle drei Diagnosefragen, um Anschlussprobleme von WLAN-Problemen zu unterscheiden. Gib keine Geschwindigkeitsgarantie.|Zuerst Ursache eingrenzen.|Sofort einen schnelleren Tarif empfehlen.
+MagentaTV: Kundenbedarf|Streaming-Angebote und Konditionen können sich ändern.|Ein fiktiver Kunde möchte Fernsehen und Streaming. Prompt: Stelle drei Bedarfsfragen und erkläre den Unterschied zwischen linearem TV und Streaming. Nenne keine ungeprüften Preise. Prüfe aktuelle Angebote auf telekom.de.|Bedarf erfragen und aktuelle Konditionen prüfen.|Alte KI-Preise verbindlich zusagen.
+eSIM im Kundengespräch|Gespeicherte eSIM-Profile und gleichzeitig aktive Leitungen sind nicht dasselbe. Modell und Region sind entscheidend.|Ein fiktiver Kunde fragt nach eSIMs beim iPhone 15. Prompt: Wie viele eSIM-Profile kann ein iPhone 15 (deutsches Modell) speichern und wie viele Leitungen gleichzeitig nutzen? Trenne beide Angaben, nenne die offizielle Apple-Quelle und kennzeichne Unsicherheit. Öffne die Quelle und prüfe beide Angaben.|Modell, gespeicherte Profile und aktive Leitungen getrennt prüfen.|Die Anzahl ist bei allen Smartphones gleich.
+Schwierige Gespräche|KI kann deeskalierende Formulierungen vorschlagen.|Spiele einen fiktiven verärgerten Kunden und übe eine empathische Antwort.|Zuhören und Verständnis zeigen.|Den Kunden beschuldigen.
+Englische Beratung|Sprachtraining ist mit fiktiven Dialogen möglich.|Simuliere eine kurze Smartphone-Beratung auf Englisch.|Bei Unsicherheit nachfragen.|Übersetzungen nie prüfen.
+Ask T: Rufnummernmitnahme|Prozesse und Bedingungen können sich ändern.|Frage im freigegebenen Ask T: Welche Schritte gelten aktuell für die Rufnummernmitnahme eines fiktiven Privatkunden? Nenne die gültige interne Quelle. Prüfe diese, bevor du eine Zusage machst.|Aktuellen Prozess anhand freigegebener Quelle prüfen.|KI-Antwort ist automatisch verbindlich.
+WLAN Call und VoLTE|Gerät, Software und Anbieter beeinflussen die Unterstützung.|Ein Kunde fragt nach WLAN Call beim Galaxy A53 5G. Prompt: Erkläre WLAN Call und VoLTE in zwei Sätzen und nenne die offiziellen Hersteller- und Anbieterquellen zur Unterstützung beim deutschen Galaxy A53 5G. Prüfe eine Quelle.|Gerätevariante und Anbieterbedingungen prüfen.|Jedes 5G-Gerät unterstützt automatisch alle Funktionen.
+E-Mail entwerfen|KI kann Ton und Struktur verbessern.|Schreibe eine fiktive Einladung zu einem Lerntermin.|Vor Versand prüfen.|Automatisch versenden.
+Checkliste|KI kann Abläufe strukturieren.|Erstelle fünf Punkte für die Vorbereitung eines fiktiven Trainings.|Checkliste auf Vollständigkeit prüfen.|KI kennt jeden internen Ablauf.
+2-2-1 trainieren|Zwei Optionen und eine begründete Empfehlung helfen bei Entscheidungen.|Simuliere zwei fiktive Tarife, zwei Geräte und eine bedarfsgerechte Empfehlung ohne Preise.|Empfehlung am Bedarf ausrichten.|Teuerstes Angebot immer empfehlen.
+Zusammenfassen|Zusammenfassungen können Details verlieren.|Fasse zusammen: Ein Team trifft sich Montag, bringt Ideen mit und entscheidet Freitag.|Original und Zusammenfassung vergleichen.|Original ist danach überflüssig.
+Werbetext|KI liefert Entwürfe, keine Freigaben.|Schreibe einen fiktiven Werbetext für einen Lernabend.|Werbeaussagen und Freigabe prüfen.|Jeden Entwurf veröffentlichen.
+Faktencheck|Prüfe Aussagen anhand zuverlässiger Quellen.|Nenne drei überprüfbare Aussagen über WLAN und prüfe eine.|Unabhängige Quellen nutzen.|Nur dieselbe KI erneut fragen.
+Anwendercheck|Gute Prompts und sichere Prüfung gehören zusammen.|Formuliere einen Prompt mit Rolle, Ziel, Format und Prüfschritt.|Prüfung bleibt menschliche Aufgabe.|KI übernimmt Verantwortung.
+Komplexe Prompts|Strukturiere mehrere Anforderungen klar.|Erstelle ein dreiminütiges Training mit Ziel, Beispiel und Quiz.|Anforderungen klar trennen.|Widersprüche absichtlich einbauen.
+Prompt-Vorlagen|Platzhalter machen Prompts wiederverwendbar.|Erstelle eine Vorlage für Erklärungen mit Platzhaltern Thema und Zielgruppe.|Platzhalter bewusst ausfüllen.|Kundendaten dauerhaft speichern.
+KI-Assistent konzipieren|Definiere Aufgabe, Grenzen und gewünschtes Format.|Entwirf Regeln für einen fiktiven Lernassistenten.|Grenzen und Eskalation definieren.|Assistent darf alles entscheiden.
+Verkaufstraining|Kurze Rollenspiele brauchen ein klares Lernziel.|Entwirf eine Übung zum Erfragen von Kundenbedürfnissen.|Konkretes Lernziel festlegen.|Nur Abschlüsse bewerten.
+Gespräch reflektieren|Fiktive Dialoge erlauben Feedback ohne Mitarbeiterüberwachung.|Bewerte diesen fiktiven Satz: Was ist Ihnen bei Ihrem Handy wichtig?|Feedback auf Verhalten beziehen.|Persönlichkeit diagnostizieren.
+GROW-Coaching|GROW steht für Goal, Reality, Options, Will beziehungsweise Way forward.|Formuliere je eine GROW-Frage für ein fiktives Lernziel.|Eigenständige Lösungen fördern.|Lösung immer vorgeben.
+Morgenbriefing|Ein Briefing braucht Fokus und klare Aktionen.|Erstelle ein fiktives dreiminütiges Briefing zum Thema Zuhören.|Reale interne Inhalte nur freigegeben verarbeiten.|Interne Zahlen öffentlich eingeben.
+Marketingidee|KI unterstützt Ideenfindung.|Entwickle drei Ideen für einen fiktiven Technik-Lernabend.|Marken- und Werberegeln beachten.|Ideen automatisch veröffentlichen.
+Flyerentwurf|Ein Entwurf benötigt Zielgruppe und Botschaft.|Entwirf einen Flyertext für einen fiktiven KI-Lernabend.|Rechte und Aussagen prüfen.|Fremde Logos beliebig nutzen.
+Präsentation|Eine klare Struktur hilft beim Vermitteln.|Erstelle eine Gliederung mit drei Folien über sichere KI-Nutzung.|Inhalte vor Präsentation prüfen.|Quellen weglassen.
+Tabellen analysieren|KI kann einfache Daten interpretieren, aber Rechenfehler machen.|Analysiere fiktive Werte A=12, B=8, C=10 und berechne den Mittelwert.|Ergebnis selbst nachrechnen.|Jede Rechnung ungeprüft übernehmen.
+Muster erkennen|Zusammenhang bedeutet nicht Ursache.|Interpretiere fiktive Lernzahlen 2, 4, 6, 8 über vier Wochen.|Keine unbelegte Ursache behaupten.|Anstieg beweist eine Ursache.
+Prozess verbessern|KI kann Alternativen für Abläufe vorschlagen.|Vereinfache einen fiktiven Ablauf mit fünf Schritten zur Trainingsvorbereitung.|Vorschläge praktisch testen.|Jeden Prozess sofort ändern.
+Modelle vergleichen|Modelle unterscheiden sich nach Aufgabe und Version.|Vergleiche zwei zugelassene KI-Werkzeuge anhand derselben Frage.|Gleiche Kriterien nutzen.|Ein Ergebnis beweist allgemeine Überlegenheit.
+Recherche mit Quellen|Quellen müssen existieren und die Aussage stützen.|Recherchiere eine allgemeine WLAN-Frage mit zwei Quellen, sofern Webzugriff verfügbar.|Quellen öffnen und prüfen.|Erfundene Links akzeptieren.
+App-Idee|Eine App beginnt mit Nutzerproblem und Anforderungen.|Skizziere eine App für fiktive Lernkarten mit drei Funktionen.|Datenschutz früh berücksichtigen.|Sofort echte Daten sammeln.
+Automatisierung|Wiederkehrende Aufgaben können automatisiert werden, wenn freigegeben.|Nenne drei fiktive Routineaufgaben und passende Kontrollpunkte.|Menschliche Kontrolle einplanen.|Automatisch alles ausführen.
+Eigener Anwendungsfall|Nutzen und Risiken sollten gemeinsam betrachtet werden.|Entwickle einen sicheren KI-Anwendungsfall für ein fiktives Shopteam.|Nutzen und Risiken beschreiben.|Nur Geschwindigkeit bewerten.
+Kollegen trainieren|Gute Übungen sind kurz und überprüfbar.|Erstelle ein fünfminütiges Nugget mit Lernziel, Aufgabe und Quiz.|Lernziel und Wissenscheck verbinden.|Nur einen langen Vortrag erstellen.
+Profi-Abschluss|Verantwortliche KI-Nutzung verbindet Nutzen, Sicherheit und Kontrolle.|Erstelle fünf Regeln für verantwortliche KI-Nutzung im Shop.|Freigaben, Datenschutz und Prüfung beachten.|KI entscheidet eigenständig über Kunden.`;
+const lessons=raw.split('\n').map((x,i)=>({i,...Object.fromEntries(['title','info','task','right','wrong'].map((k,j)=>[k,x.split('|')[j]]))}));
+let db=window.initialDB,active='me',page=db.me.name?'home':'profile',level=0,current=0,step=0;const app=document.querySelector('#app');const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let queue=Promise.resolve();
+async function requestApi(path,data){return guestApi(path,data);}
+function save(){
+  const {name='',nick='',shop='',theme='system',font=16,motion=true,compact=false,favorites=[],ideas=[]}=db.me;
+  const snapshot=structuredClone({name,nick,shop,theme,font,motion,compact,favorites,ideas});
+  const pending=queue.catch(()=>{}).then(()=>requestApi('profile',snapshot,'PUT'));
+  queue=pending;
+  pending.then(()=>document.querySelector('#sync').textContent='Im Browser gespeichert',()=>document.querySelector('#sync').textContent='Speichern fehlgeschlagen. Bitte erneut versuchen.');
+  return pending;
+}
+const profile=()=>db[active]||{done:[],name:'Gast',shop:''};const levels=['Anfänger','Fortgeschritten','Profi'];function go(p){page=p;render()}function render(){renderPage();if(page==='lesson'&&window.practiceCases[current])app.insertAdjacentHTML('beforeend',practiceCard());}
+function renderPage(){applyPrefs();document.querySelector('#nav').innerHTML=['home|Start','catalog|Trainings','tools|KI-Bibliothek','prompts|Prompt-Bibliothek','awards|Erfolge','path|Mein Lernweg','exam|KI-Führerschein','community|KI gemeinsam','roadmap|Zukunft','profile|Profil','briefing|Briefing','discover|Entdecken'].map(x=>{let [p,t]=x.split('|');return `<button class="${page===p?'primary':''}" onclick="go('${p}')">${t}</button>`}).join('');let p=profile(),n=credits().length;if(page==='briefing'){app.innerHTML=briefingStudio()}else if(page==='trainer'&&window.isAdmin){app.innerHTML=trainerStudio()}else if(page==='path'){app.innerHTML=learningPath()}else if(page==='discover'){app.innerHTML=discover()}else if(['feedback','admin'].includes(page)){app.innerHTML=page==='admin'&&window.isAdmin?'<div class=card><h1>Betreiberstudio</h1><a href=/admin>Geschützte Teilnehmerverwaltung öffnen</a></div>':management(page)}else if(page==='home'){app.innerHTML=`<div class="hero"><div class="tag">DEINE DIGITALE KI-AKADEMIE</div><h1>Entdecken. Anwenden. Weiterdenken.</h1><p>Hallo ${esc(p.nick||p.name)}! Dein Lernfortschritt bleibt in diesem Browser.</p><button class="primary" onclick="start(${lessons.find(x=>!credits().includes(x.i))?.i??0})">Nächstes Training</button></div>${weeklyCard()}<div class="grid"><div class="card"><div class="muted">Abgeschlossen</div><h2>${n}/60</h2><div class="bar"><i style="width:${n/60*100}%"></i></div></div><div class="card"><div class="muted">Erfahrungspunkte</div><h2 class="pink">${n*10} XP</h2></div><div class="card"><div class="muted">Dein Lernstatus</div><h2>${n===60?'KI-Experte':levelDone(0)&&levelDone(1)?'KI-Anwender':levelDone(0)?'KI-Starter':'Auf Entdeckungsreise'}</h2></div></div><div class="grid">${levels.map((l,i)=>`<div class="card"><div class="tag pink">LEVEL 0${i+1}</div><h2>${l}</h2><p>${credits().filter(x=>Math.floor(x/20)===i).length}/20 Nuggets</p><button onclick="level=${i};go('catalog')">Trainings ansehen</button></div>`).join('')}</div>`}else if(page==='catalog'){app.innerHTML=`<h1>Trainingskatalog</h1><nav>${levels.map((l,i)=>`<button class="${level===i?'primary':''}" onclick="level=${i};render()">${l}</button>`).join('')}</nav><div class="card">${lessons.slice(level*20,level*20+20).map(l=>`<button class="lesson" onclick="start(${l.i})"><span>${String(l.i+1).padStart(2,'0')} · ${esc(l.title)}</span><span class="pink">${p.done.includes(l.i)?'✓':credits().includes(l.i)?'Anerkannt':'5 Min.'}</span></button>`).join('')}</div>`}else if(page==='lesson'){let l=lessons[current];app.innerHTML=`<button onclick="go('catalog')">Zum Katalog</button><div class="card" style="margin-top:16px"><div class="tag pink">LEVEL ${Math.floor(current/20)+1} · NUGGET ${current+1} · MAX. 5 MIN.</div><h1>${esc(l.title)}</h1><button onclick="favorite()">${(p.favorites||[]).includes(current)?'★ Favorit entfernen':'☆ Als Favorit speichern'}</button><div class="bar"><i style="width:${(step+1)*25}%"></i></div><p class="muted">Schritt ${step+1} von 4</p>${step===0?`<h2>Verstehen</h2><p>${esc(l.info)}</p><button class="primary" onclick="step++;render()">Weiter</button>`:step===1?`<h2>Ausprobieren</h2>${current===14?'<p><a href="https://www.telekom.de/hilfe/frag-magenta" target="_blank" rel="noopener">Frag Magenta öffnen</a></p>':''}<p>Nutze ausschließlich ein zugelassenes Werkzeug und fiktive Daten. Falls das Werkzeug fehlt, besprich die Aufgabe im Team.</p><div class="prompt">${esc(l.task)}</div><p>${current===14?'':'<button onclick="copyTask()">Prompt kopieren</button>'} <button class="primary" onclick="step++;render()">Aufgabe bearbeitet</button></p>`:step===2?`<h2>Wissenscheck</h2><p>Welche Aussage ist richtig?</p>${(current%2?[l.wrong,l.right]:[l.right,l.wrong]).map((a,i)=>`<button class="choice" onclick="check(${i})">${esc(a)}</button>`).join('')}<p id="feedback" role="status"></p>`:`<div class="celebrate"><div style="font-size:48px">✦</div><h2 class="pink">Training geschafft!</h2><h2>${earned?'+10 XP':active?'Wiederholung abgeschlossen':'Training abgeschlossen'}</h2><p>Dein Wissen wächst mit jedem Schritt.</p></div><p><button onclick="go('awards')">Meine Auszeichnungen</button> ${active?`<button onclick="printCert('lesson',${current})">Urkunde drucken</button>`:''}</p><p>${active?'Dein Lernfortschritt wird online gespeichert.':'Lege ein Profil an, um Fortschritte zu speichern.'}</p><button class="primary" onclick="${current<59?`start(${current+1})`:"go('home')"}">Weiter lernen</button>`}</div>`}else if(['exam','community','roadmap'].includes(page)){app.innerHTML=extra(page)}else if(page==='awards'){app.innerHTML=awards()}else if(page==='profile'){app.innerHTML=preferences()}else if(page==='tools'){app.innerHTML='<h1>KI-Bibliothek</h1><p>Externe Werkzeuge nur gemäß Freigabe nutzen. Private Registrierung freiwillig.</p><div class="grid">'+[['Ask T','Interne KI – Zugang über eure freigegebenen Systeme',''],['Frag Magenta','Digitaler Telekom-Assistent für Support, Produktinfos und Services','https://www.telekom.de/hilfe/frag-magenta'],['ChatGPT','Texte, Ideen, Rollenspiele','https://chatgpt.com'],['Copilot','Produktivität und Office, je nach Lizenz','https://copilot.microsoft.com'],['Gemini','Texte und multimodale Aufgaben','https://gemini.google.com'],['Claude','Text und Analyse','https://claude.ai'],['Perplexity','Recherche mit Quellen','https://www.perplexity.ai'],['Canva','Designentwürfe','https://www.canva.com']].map(([n,d,u])=>`<div class="card"><h2>${n}</h2><p>${d}</p>${u?`<a href="${u}" target="_blank" rel="noopener">Website öffnen</a>`:''}</div>`).join('')+'</div>'}else{app.innerHTML='<h1>Prompt-Bibliothek</h1><div class="grid">'+lessons.filter(x=>[7,20,24,35,41,46,54,58].includes(x.i)).map(l=>`<div class="card"><h3>${esc(l.title)}</h3><p>${esc(l.task)}</p><button onclick="copyText(${l.i})">Kopieren</button></div>`).join('')+'</div>'}}
+function start(i){practiceAnswer=null;current=i;level=Math.floor(i/20);step=0;go('lesson')}let earned=false;async function check(choice){
+  const lesson=current, feedback=document.querySelector('#feedback');
+  feedback.textContent='Antwort wird geprüft …';
+  try{
+    const {correct}=await requestApi('lesson',{lesson,choice});
+    if(!correct){feedback.textContent='Nicht ganz. Lies die Erklärung noch einmal und versuche es erneut.';return;}
+    const newCredit=!credits().includes(lesson);
+    if(!profile().done.includes(lesson))profile().done.push(lesson);
+    if(page==='lesson'&&current===lesson&&step===2){earned=newCredit;step=3;render();}
+    document.querySelector('#sync').textContent='Im Browser gespeichert';
+  }catch(error){feedback.textContent=error.message;}
+}
+function copyText(i){let t=lessons[i].task;if(navigator.clipboard)navigator.clipboard.writeText(t).catch(()=>prompt('Prompt kopieren:',t));else prompt('Prompt kopieren:',t)}function copyTask(){copyText(current)}
+function levelDone(i){return lessons.slice(i*20,i*20+20).every(l=>credits().includes(l.i))}
+function awards(){let p=profile();return `<h1>Deine Erfolge</h1><p>Jedes abgeschlossene Nugget bringt einmalig 10 XP. Deine Auszeichnungen bleiben in diesem Browser.</p><div class="grid">${['KI-Starter','KI-Anwender','KI-Experte'].map((t,i)=>`<div class="card"><div class="medal ${['','silver','gold'][i]} ${levelDone(i)?'':'locked'}">${['✦','⚡','★'][i]}</div><div class="tag pink">${['BRONZE','SILBER','GOLD'][i]}</div><h2>${t}</h2><p>${credits().filter(x=>Math.floor(x/20)===i).length}/20 Trainings</p>${levelDone(i)?`<button class="primary" onclick="printCert('level',${i})">Urkunde drucken</button>`:'<p class="muted">Noch nicht freigeschaltet</p>'}</div>`).join('')}</div><div class="card"><h2>Deine Trainingsnachweise</h2>${p.done.length?p.done.slice().sort((a,b)=>a-b).map(i=>`<button class="lesson" onclick="printCert('lesson',${i})"><span>✓ ${esc(lessons[i].title)}</span><span class="pink">Urkunde</span></button>`).join(''):'<p>Schließe dein erstes Training ab.</p>'}</div>`}
+function printCert(type,i){if(!active||!(type==='level'?levelDone(i):profile().done.includes(i)))return;let p=profile();let t=type==='level'?['KI-Starter','KI-Anwender','KI-Experte'][i]:lessons[i].title;let c=document.getElementById('certificate');c.innerHTML=`<div class="tag pink">✳ KI-KOMPASS · VKG 21 SACHSEN · REGION SÜDOST</div><h1>Teilnahmeurkunde</h1><p>Für den erfolgreichen Abschluss erhält</p><h2>${esc(p.name)}</h2><p>${esc(p.shop)}</p><h2 class="pink">${esc(t)}</h2><p>${type==='level'?((profile().recognized||[]).includes(i)?'Kompetenzcheck und Pflichttrainings · 200 XP':'20 Lern-Nuggets · 200 XP'):'1 Lern-Nugget · 10 XP'}</p><p>Ausgestellt am ${new Date().toLocaleDateString('de-DE')}</p><small>Interner Lernnachweis des Prototyps · keine offizielle Telekom-Zertifizierung</small>`;document.body.classList.add('printing');window.print();document.body.classList.remove('printing')}
+
+const phases=[['1.0','KI entdecken','Grundlagen und erste Erfahrungen','Verfügbar'],['2.0','KI erleben','60 Nuggets, XP und Urkunden','Verfügbar'],['3.0','KI beherrschen','Einstufung, Praxisfragen und KI-Führerschein','Pilot'],['4.0','KI gemeinsam entwickeln','Challenges und Ideenwerkstatt','Lokaler Pilot · Feedback und Editor'],['5.0','KI-Akademie Retail','Regionenübergreifende Plattform','Online-Freigabe offen']];
+const questions=[['Was gehört niemals in eine nicht freigegebene KI?','Echte Kundendaten','Fiktive Beispiele'],['Eine KI nennt einen Tarifpreis. Was tust du?','In freigegebener Quelle prüfen','Ungeprüft übernehmen'],['Wie verbesserst du einen Prompt?','Ziel und Kontext konkretisieren','Nur lauter formulieren'],['Ein Kunde ist verärgert. Wie trainierst du sicher?','Fiktives Rollenspiel','Kundendaten hochladen'],['Eine KI nennt eine Quelle. Was ist wichtig?','Quelle öffnen und Aussage prüfen','Link allein genügt'],['Wer verantwortet die Beratung?','Der Mensch','Die KI'],['Wie wählst du ein KI-Werkzeug?','Nach Aufgabe und Freigabe','Nur nach Bekanntheit'],['Was ist eine sinnvolle Automatisierung?','Freigegebener Ablauf mit Kontrolle','Ungeprüfte Kundenentscheidungen']];
+let mode='placement', answers={}, license=null;
+function extra(p){if(p==='roadmap')return `<div class="hero"><div class="tag">REGION SÜDOST · VKG 21 SACHSEN</div><h1>Unsere Zukunft beginnt jetzt.</h1><p>Von den ersten Schritten zur KI-Akademie Retail.</p></div><div class="grid">${phases.map(([v,t,d,status])=>`<div class="card"><div class="tag pink">VERSION ${v} · ${status}</div><h2>${t}</h2><p>${d}</p></div>`).join('')}</div>`;
+if(p==='exam'&&mode==='exam')return licenseCard();
+if(p==='community')return `<div class="hero"><h1>KI gemeinsam entwickeln</h1><p>Wissen teilen. Ideen entdecken. Gemeinsam wachsen.</p></div><div class="grid"><div class="card"><div class="tag pink">CHALLENGE · 5 MINUTEN</div><h2>${esc(settings.challengeTitle)}</h2><p>${esc(settings.challengeText)}</p><button onclick="start(${settings.challengeLesson})">Passendes Training</button></div><div class="card"><h2>Ideenwerkstatt</h2><p>Nur fiktive Beispiele, keine Kunden- oder Mitarbeiterdaten. Ideen werden in diesem Browser gespeichert.</p><textarea id="idea" maxlength="500" rows="4" style="width:100%" placeholder="Meine KI-Idee"></textarea><button class="primary" onclick="addIdea()">Idee speichern</button></div></div><div class="card"><h2>Meine Ideen</h2>${(profile().ideas||[]).map((x,i)=>`<p>${esc(x)} <button onclick="removeIdea(${i})">Löschen</button></p>`).join('')||'Noch keine Ideen.'}</div>`;
+return `<div class="hero"><h1>KI beherrschen</h1><p>Teste dein Wissen mit acht kurzen Praxisfragen.</p></div><div class="card"><nav><button class="${mode==='placement'?'primary':''}" onclick="mode='placement';license=null;answers={};render()">Einstufungstest</button><button class="${mode==='exam'?'primary':''}" onclick="mode='exam';license=null;answers={};render()">KI-Führerschein</button></nav><p>${mode==='exam'?'Bestehen: mindestens 7 von 8 richtigen Antworten und alle 60 Nuggets absolviert oder anerkannt.':'Erhalte eine unverbindliche Lernempfehlung.'}</p>${questions.map(([q,a,b],i)=>`<fieldset style="border:0;border-bottom:1px solid #eee;padding:12px 0"><legend><b>${i+1}. ${q}</b></legend>${(i%2?[[b,0],[a,1]]:[[a,0],[b,1]]).map(([t,v])=>`<label><input type="radio" name="q${i}" ${answers[i]===v?'checked':''} onchange="answers[${i}]=${v}"> ${t}</label>`).join('')}</fieldset>`).join('')}<button class="primary" onclick="evaluateQuiz()">Auswerten</button><p id="result" role="status"></p>${profile().passed?'<button onclick="printLicense()">KI-Führerschein drucken</button>':''}</div>`;}
+function addIdea(){if(!active){alert('Bitte zuerst ein Profil erstellen.');return}let t=document.querySelector('#idea').value.trim();if(t){if((profile().ideas||[]).length>=25)return alert('Bitte zuerst eine gespeicherte Idee entfernen.');(profile().ideas??=[]).push(t);save();render()}}
+function removeIdea(i){profile().ideas.splice(i,1);save();render()}
+async function evaluateQuiz(){
+  const result=document.querySelector('#result');
+  if(Object.keys(answers).length!==questions.length){result.textContent='Bitte alle Fragen beantworten.';return;}
+  const values=questions.map((_,i)=>answers[i]);
+  if(mode==='placement'){
+    const n=values.filter((value,i)=>value===i%2).length;
+    result.textContent=n+'/8 richtig. Empfehlung: '+(n>=7?'Profi':n>=5?'Fortgeschritten':'Anfänger')+'. Datenschutz-Grundlagen bitte immer absolvieren.';
+    return;
+  }
+
+}
+function printLicense(){if(!active||!profile().passed)return;document.querySelector('#certificate').innerHTML=`<div class="tag pink">KI-KOMPASS · REGION SÜDOST</div><h1>KI-Führerschein</h1><p>Persönlicher Lernnachweis</p><h2>${esc(profile().name)}</h2><p>60 absolvierte oder anerkannte Nuggets · 600 XP · Wissenscheck bestanden</p><small>Persönlicher Lernnachweis · keine offizielle Telekom-Zertifizierung</small>`;document.body.classList.add('printing');window.print();document.body.classList.remove('printing')}
+const settings={challengeTitle:'Erkläre Glasfaser einem Kind',challengeText:'Erstelle mit einer zugelassenen KI eine einfache Erklärung. Besprecht sie im Team.',challengeLesson:26};
+function management(p){if(p==='feedback')return `<div class="hero"><h1>Deine Stimme zählt.</h1><p>Hilf uns, den KI-Kompass zu verbessern.</p></div><div class="card"><h2>Feedback geben</h2><label>Bewertung <select id="rating">${[5,4,3,2,1].map(n=>`<option>${n}</option>`).join('')}</select></label><label>Bereich <select id="category"><option>Trainings</option><option>Design</option><option>Technik</option><option>Neue Ideen</option></select></label><p><textarea id="comment" maxlength="1000" rows="5" placeholder="Was können wir verbessern? Keine personenbezogenen Daten." style="width:100%"></textarea></p><button class="primary" onclick="submitFeedback()">Feedback senden</button><p id="status"></p></div>`;}
+async function submitFeedback(){
+  const comment=document.querySelector('#comment');
+  const status=document.querySelector('#status');
+  if(!comment.value.trim()){status.textContent='Bitte gib einen Kommentar ein.';return;}
+  try{
+    await requestApi('feedback',{rating:+document.querySelector('#rating').value,category:document.querySelector('#category').value,comment:comment.value});
+    comment.value='';status.textContent='Danke! Dein Feedback wurde gespeichert.';
+  }catch(error){status.textContent=error.message;}
+}
+function discover(){return `<div class="hero"><div class="tag">KI-AKADEMIE RETAIL · 6.1</div><h1>Dein Wissen. Deine Zukunft.</h1><p>Entdecke neue Lernwege und finde passende Nuggets.</p></div><div class="card"><h2>Trainings suchen</h2><input placeholder="z. B. Datenschutz" oninput="searchLessons(this.value)" style="width:100%"><div id="matches"></div></div><div class="grid"><div class="card"><h2>KI-Glossar</h2>${[['Prompt','Anweisung an eine KI'],['LLM','Großes Sprachmodell'],['Halluzination','Plausibel klingende, falsche KI-Antwort'],['Agent','System, das Aufgaben in mehreren Schritten bearbeiten kann'],['Multimodal','Verarbeitung verschiedener Medienarten']].map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join('')}</div><div class="card"><h2>Mein Tages-Nugget</h2><p>${esc(lessons[Math.floor(Date.now()/86400000)%60].title)}</p><button class="primary" onclick="start(${Math.floor(Date.now()/86400000)%60})">Jetzt lernen</button><h2 style="margin-top:24px">Meine Favoriten</h2>${(profile().favorites||[]).map(i=>`<button class="lesson" onclick="start(${i})">${esc(lessons[i].title)}</button>`).join('')||'Noch keine Favoriten.'}</div></div>`}
+function searchLessons(q){document.querySelector('#matches').innerHTML=lessons.filter(l=>(l.title+' '+l.info).toLowerCase().includes(q.toLowerCase())).map(l=>`<button class="lesson" onclick="start(${l.i})">${esc(l.title)}</button>`).join('')}
+function favorite(){if(!active)return alert('Bitte zuerst ein Profil erstellen.');let f=profile().favorites??=[];let i=f.indexOf(current);if(i<0)f.push(current);else f.splice(i,1);save();render()}
+
+const mandatory=[4,3,12,17,38];
+function credits(){let p=profile();return [...new Set([...p.done,...lessons.filter(l=>(p.recognized||[]).includes(Math.floor(l.i/20))&&!mandatory.includes(l.i)).map(l=>l.i)])]}
+let testLevel=-1, testItems=[], testAnswers={}, testToken='';
+async function beginCheck(i){
+  if(!mandatory.every(x=>profile().done.includes(x)))return alert('Bitte zuerst die fünf Pflicht-Nuggets absolvieren.');
+  if(i>0&&!levelDone(i-1))return alert('Bitte zuerst die vorherige Stufe abschließen oder anerkennen lassen.');
+  try{
+    const {items,token}=await requestApi('skill/start',{level:i});
+    testLevel=i;testToken=token;testItems=items.map(({i,opts})=>({l:lessons[i],opts}));testAnswers={};render();
+  }catch(error){alert(error.message);}
+}
+function learningPath(){let p=profile();if(!active)return `<div class="card"><h1>Dein individueller Lernweg</h1><p>Erstelle zuerst dein Profil.</p><button onclick="go('profile')">Profil erstellen</button></div>`;if(testLevel>=0)return `<div class="card"><h1>Kompetenzcheck · ${levels[testLevel]}</h1><p>10 Fragen · ca. 5 Minuten · ${testLevel===2?9:8} richtige Antworten erforderlich. Datenschutzfrage muss richtig sein.</p>${testItems.map(({l,opts},i)=>`<fieldset style="border:0;padding:12px"><legend>${i+1}. ${esc(l.title)} – welche Aussage stimmt?</legend>${opts.map((a,j)=>`<label><input type="radio" name="skill${i}" onchange="testAnswers[${i}]=${j}"> ${esc(a)}</label>`).join('')}</fieldset>`).join('')}<button class="primary" onclick="finishCheck()">Auswerten</button> <button onclick="testLevel=-1;render()">Abbrechen</button><p id="skillResult"></p></div>`;return `<div class="hero"><h1>Dein individueller Lernweg</h1><p>Vorwissen anerkennen lassen oder von Grund auf lernen.</p></div><div class="card"><h2>Pflicht-Nuggets · ${mandatory.filter(i=>p.done.includes(i)).length}/5</h2>${mandatory.map(i=>`<button class="lesson" onclick="start(${i})">${esc(lessons[i].title)} <span>${p.done.includes(i)?'✓':'5 Min.'}</span></button>`).join('')}</div><div class="grid">${levels.map((l,i)=>`<div class="card"><h2>${l}</h2><p>${credits().filter(x=>Math.floor(x/20)===i).length}/20 · ${(p.recognized||[]).includes(i)?'Kompetenz anerkannt':'Regulärer Lernweg'}</p><button onclick="level=${i};go('catalog')">Trainings ansehen</button> <button class="primary" onclick="beginCheck(${i})">Kompetenzcheck</button></div>`).join('')}</div>`}
+async function finishCheck(){
+  const status=document.querySelector('#skillResult');
+  if(Object.keys(testAnswers).length!==10){status.textContent='Bitte alle Fragen beantworten.';return;}
+  try{
+    const {passed,missed}=await requestApi('skill/finish',{token:testToken,answers:testItems.map((_,i)=>testAnswers[i])});
+    if(passed){
+      profile().recognized=[...new Set([...(profile().recognized||[]),testLevel])];testLevel=-1;render();alert('Bestanden! Kompetenz anerkannt.');
+    }else{
+      status.textContent=`${10-missed.length}/10 richtig. Empfohlene Nuggets: ${missed.map(i=>lessons[i].title).join(', ')}. Starte für eine Wiederholung einen neuen Kompetenzcheck.`;
+    }
+  }catch(error){status.textContent=error.message;}
+}
+function applyPrefs(){let p=profile();document.body.dataset.theme=p.theme==='dark'||((p.theme||'system')==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.body.style.fontSize=(p.font||16)+'px';document.body.classList.toggle('compact',!!p.compact);document.body.classList.toggle('quiet',p.motion===false)}
+function preferences(){let p=profile();return `<div class="card"><h1>Dein Profil & Einstellungen</h1><label>Name <input id="realname" value="${esc(p.name||'')}" maxlength="80"></label><label>Spitzname <input id="nickname" value="${esc(p.nick||'')}" maxlength="40"></label><label>Design <select id="theme" onchange="previewPrefs()">${['light','dark','system'].map((t,i)=>`<option value="${t}" ${t===(p.theme||'system')?'selected':''}>${['Hell','Dunkel','System'][i]}</option>`).join('')}</select></label><label>Schriftgröße <input id="font" type="range" min="14" max="22" value="${p.font||16}" oninput="previewPrefs()"> <span id="sizeLabel">${p.font||16} px</span></label><label><input id="motion" type="checkbox" ${p.motion!==false?'checked':''}> Erfolgsanimationen</label><label><input id="compact" type="checkbox" ${p.compact?'checked':''}> Kompakte Ansicht</label><button class="primary" onclick="storePrefs()">Profil speichern</button><p>Deine Einstellungen bleiben in diesem Browser.</p></div>`}
+function previewPrefs(){let p=profile();p.theme=document.querySelector('#theme').value;p.font=+document.querySelector('#font').value;document.querySelector('#sizeLabel').textContent=p.font+' px';applyPrefs()}
+async function storePrefs(){let p=profile();p.name=document.querySelector('#realname').value.trim();if(!p.name)return alert('Bitte Namen eingeben');p.nick=document.querySelector('#nickname').value.trim();p.motion=document.querySelector('#motion').checked;p.compact=document.querySelector('#compact').checked;previewPrefs();try{await save();go('home')}catch(error){alert(error.message)}}
+function trainerStudio(){return `<div class="hero"><h1>Trainerstudio</h1><p>Begleitetes Lernen ohne persönliches KI-Konto. Wähle ein Trainingsblatt, öffne das PDF und drucke es aus.</p></div>${weeklyTrainer()}${briefingStudio()}<div class="card"><h2>Trainingsmaterial</h2><p><a href="./trainer/trainings.pdf" target="_blank" rel="noopener">Alle 60 Trainings</a></p>${levels.map((l,i)=>`<details><summary>${l} · 20 Nuggets</summary><p><a href="./trainer/level-${i+1}.pdf" target="_blank" rel="noopener">Ganzes Level drucken</a></p>${lessons.slice(i*20,i*20+20).map(n=>`<p><a href="./trainer/nugget-${String(n.i+1).padStart(2,'0')}.pdf" target="_blank" rel="noopener">${n.i+1} · ${esc(n.title)} – PDF</a></p>`).join('')}</details>`).join('')}<p class="muted">Präsenztrainings werden derzeit nicht automatisch als persönlicher Lernfortschritt erfasst.</p></div>`}
+function weeklyCard(){
+  const item=window.weeklyTraining;
+  if(!item||item.shop!==profile().shop)return '';
+  const done=profile().done.includes(item.lesson);
+  return `<section class="card"><h2>Training dieser Woche</h2><p>${esc(lessons[item.lesson].title)} · Bis ${esc(item.due.split('-').reverse().join('.'))} · ${done?'Abgeschlossen':'Offen'}</p><button class="primary" onclick="start(${item.lesson})">${done?'Wiederholen':'Training öffnen'}</button></section>`;
+}
+let trainerShop=window.isOwner ? (profile().shop||window.shops[0]) : window.trainingShop;
+function lessonOptions(){
+  return lessons.map(({i,title})=>`<option value="${i}">${i+1} · ${esc(title)}</option>`).join('');
+}
+function weeklyTrainer(){
+  if(!trainerShop)return '<section class="card"><h2>Training dieser Woche</h2><p>Der Hauptbetreiber weist dir im Betreiberstudio einen Trainer-Shop zu.</p></section>';
+  return `<section class="card"><h2>Training dieser Woche</h2>
+    <form onsubmit="saveWeekly(event)">
+    <label>Shop ${window.isOwner?`<select id="weekly-shop" onchange="trainerShop=this.value;loadWeekly()">${window.shops.map(shop=>`<option ${shop===trainerShop?'selected':''}>${esc(shop)}</option>`).join('')}</select>`:esc(trainerShop)}</label>
+    <label>Nugget <select id="weekly-lesson">${lessonOptions()}</select></label>
+    <label>Frist in dieser Woche <input id="weekly-due" type="date" required></label>
+    <button class="primary">Zuweisung speichern</button>
+    <button type="button" onclick="loadWeekly()">Teamstand anzeigen</button>
+    </form><div id="weekly-status" role="status"></div></section>`;
+}
+async function loadWeekly(assignment){
+  const output=document.getElementById('weekly-status');
+  const shop=trainerShop;
+  output.textContent='Wird geladen …';
+  try{
+    const {training,participants}=await requestApi(assignment?'weekly/assign':'weekly/status',{shop,...assignment});
+    if(!output.isConnected||trainerShop!==shop)return;
+    if(shop===profile().shop)window.weeklyTraining=training;
+    if(!training){output.textContent='Für diesen Shop gibt es diese Woche noch keine Zuweisung.';return;}
+    document.getElementById('weekly-lesson').value=training.lesson;
+    document.getElementById('weekly-due').value=training.due;
+    output.innerHTML=`<p>${assignment?'Gespeichert. ':''}${esc(lessons[training.lesson].title)} · ${participants.filter(p=>p.done).length} von ${participants.length} abgeschlossen</p>
+      ${participants.length?`<ul>${participants.map(p=>`<li>${esc(p.name||'Profil ohne Namen')} · ${p.done?'Abgeschlossen':'Offen'}</li>`).join('')}</ul>`:'<p>Diesem Shop sind noch keine Mitarbeitenden zugeordnet.</p>'}
+      <small>Bereits früher abgeschlossene Nuggets werden angerechnet.</small>`;
+  }catch(error){output.textContent=error.message+' Die Frist muss zwischen heute und Sonntag liegen.';}
+}
+function saveWeekly(event){
+  event.preventDefault();
+  loadWeekly({lesson:+document.getElementById('weekly-lesson').value,due:document.getElementById('weekly-due').value});
+}
+
+let practiceAnswer=null;
+function practiceCard(){
+  const practice=window.practiceCases[current];
+  return `<section class="card"><h2>Praxisfall aus dem Shop</h2><p>${esc(practice.question)}</p>
+    ${practice.choices.map((choice,i)=>`<p><button onclick="practiceAnswer=${i};render()">${esc(choice)}</button></p>`).join('')}
+    ${practiceAnswer===null?'':`<div role="status"><p><strong>${practiceAnswer===practice.correct?'Richtig.':'Achte darauf.'}</strong> ${esc(practice.feedback)}</p><p><strong>Musterlösung</strong> ${esc(practice.example)}</p></div>`}</section>`;
+}
+
+function licenseCard(){
+  const items=license?.questions||[];
+  return `<div class="hero"><h1>KI-Führerschein</h1><p>Bestehen erfordert 60 absolvierte oder anerkannte Nuggets, sieben von acht richtigen Wissensfragen und einen richtig gelösten Shopfall.</p></div>
+    <section class="card"><button onclick="mode='placement';license=null;answers={};render()">Einstufungstest</button>
+    ${profile().passed?'<button onclick="printLicense()">KI-Führerschein drucken</button>':''}
+    ${items.length?items.map(({question,choices},i)=>`<fieldset><legend>${i===8?'Praxisaufgabe':i+1}. ${esc(question)}</legend>
+      ${choices.map((choice,j)=>`<label><input type="radio" name="exam-${i}" ${answers[i]===j?'checked':''} onchange="answers[${i}]=${j}"> ${esc(choice)}</label>`).join('')}</fieldset>`).join(''):'<p>Für jeden Versuch werden die Fragen neu gezogen und die Antwortoptionen gemischt.</p>'}
+    <button class="primary" onclick="${items.length?'finishLicenseQuiz(this)':'startLicenseQuiz(this)'}">${items.length?'Prüfung abgeben':'Prüfung starten'}</button><p id="result" role="status"></p></section>`;
+}
+async function startLicenseQuiz(button){
+  const result=document.getElementById('result');
+  if(credits().length<60){result.textContent='Schließe zuerst deinen Lernweg mit 60 anrechenbaren Nuggets ab.';return;}
+  button.disabled=true;
+  try{
+    license=await requestApi('exam/start',{});
+    if(page==='exam'&&mode==='exam'){answers={};render();}
+  }catch(error){result.textContent=error.message;}
+  finally{button.disabled=false;}
+}
+async function finishLicenseQuiz(button){
+  const result=document.getElementById('result');
+  if(license.questions.some((_,i)=>answers[i]===undefined)){result.textContent='Bitte beantworte alle Fragen.';return;}
+  button.disabled=true;
+  try{
+    const outcome=await requestApi('exam',{token:license.token,answers:license.questions.map((_,i)=>answers[i])});
+    if(outcome.passed)profile().passed=true;
+    license=null;
+    if(page==='exam'&&mode==='exam'){
+      answers={};render();
+      document.getElementById('result').textContent=outcome.passed?'Bestanden! Dein Lernnachweis ist verfügbar.':
+        `${outcome.score}/8 Wissensfragen richtig. Praxisfall ${outcome.practicePassed?'bestanden':'offen'}. Du kannst einen neuen Versuch starten.`;
+    }
+  }catch(error){license=null;if(page==='exam'&&mode==='exam'){render();document.getElementById('result').textContent=error.message;}}
+  finally{button.disabled=false;}
+}
+
+let briefingLesson=0;
+function briefingStudio(){
+  const nugget=lessons[briefingLesson], practice=window.practiceCases[briefingLesson];
+  return `<section class="card"><h2>5‑Minuten-Briefing</h2>
+    <label>Thema <select onchange="briefingLesson=+this.value;render();document.getElementById('briefing-topic').focus()" id="briefing-topic">${lessonOptions().replace('value="'+briefingLesson+'"','selected value="'+briefingLesson+'"')}</select></label>
+    <ol><li><strong>1 Min. · Einstiegsfrage</strong><p>Wo begegnet uns „${esc(nugget.title)}“ im Shop?</p></li>
+    <li><strong>2 Min. · Live-Demo</strong><p>${esc(nugget.info)} Zeige die Aufgabe im freigegebenen KI-Werkzeug mit fiktiven Daten.</p><blockquote>${esc(nugget.task)}</blockquote></li>
+    <li><strong>2 Min. · Teamaufgabe</strong><p>${esc(practice?.question||'Wendet das Beispiel auf eine fiktive Situation im Shop an. Nennt eine Änderung, die das Ergebnis verbessern würde.')}</p>
+    <p>Auflösung für Trainer und Team. ${esc(practice?.feedback||nugget.right)}</p></li></ol>
+    <a href="./trainer/nugget-${String(briefingLesson+1).padStart(2,'0')}.pdf" target="_blank" rel="noopener">Druckblatt öffnen</a>
+    </section>`;
+}
+
+render();</script><section id="certificate" class="certificate"></section></html>
